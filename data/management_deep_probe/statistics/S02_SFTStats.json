@@ -1,0 +1,514 @@
+{
+  "n_articles": 120,
+  "ground_truth_distribution": {
+    "limited": 30,
+    "fair": 30,
+    "exceptional": 30,
+    "strong": 30
+  },
+  "model_performance": {
+    "GPT-5.2 (Baseline)": {
+      "display_name": "GPT-5.2 (Baseline)",
+      "n_valid": 120,
+      "accuracy": 0.2917,
+      "macro_f1": 0.1758,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.3333,
+          "recall": 0.9333,
+          "f1": 0.4912,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.1944,
+          "recall": 0.2333,
+          "f1": 0.2121,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.0,
+        "strong": 0.9333,
+        "fair": 0.2333,
+        "limited": 0.0
+      },
+      "prediction_distribution": {
+        "fair": 36,
+        "strong": 84
+      },
+      "confusion_matrix": [
+        [
+          0,
+          28,
+          2,
+          0
+        ],
+        [
+          0,
+          28,
+          2,
+          0
+        ],
+        [
+          0,
+          23,
+          7,
+          0
+        ],
+        [
+          0,
+          5,
+          25,
+          0
+        ]
+      ]
+    },
+    "SFT (GPT-4.1-ob)": {
+      "display_name": "SFT (GPT-4.1-ob)",
+      "n_valid": 120,
+      "accuracy": 0.55,
+      "macro_f1": 0.5577,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.4419,
+          "recall": 0.6333,
+          "f1": 0.5205,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.6087,
+          "recall": 0.4667,
+          "f1": 0.5283,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.4545,
+          "recall": 0.5,
+          "f1": 0.4762,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.8571,
+          "recall": 0.6,
+          "f1": 0.7059,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.6333,
+        "strong": 0.4667,
+        "fair": 0.5,
+        "limited": 0.6
+      },
+      "prediction_distribution": {
+        "limited": 21,
+        "fair": 33,
+        "exceptional": 43,
+        "strong": 23
+      },
+      "confusion_matrix": [
+        [
+          19,
+          4,
+          6,
+          1
+        ],
+        [
+          15,
+          14,
+          1,
+          0
+        ],
+        [
+          9,
+          4,
+          15,
+          2
+        ],
+        [
+          0,
+          1,
+          11,
+          18
+        ]
+      ]
+    },
+    "SFT (GPT-4.1-nano-ob)": {
+      "display_name": "SFT (GPT-4.1-nano-ob)",
+      "n_valid": 120,
+      "accuracy": 0.575,
+      "macro_f1": 0.573,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.5833,
+          "recall": 0.7,
+          "f1": 0.6364,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.5417,
+          "recall": 0.4333,
+          "f1": 0.4815,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.5,
+          "recall": 0.6333,
+          "f1": 0.5588,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.7273,
+          "recall": 0.5333,
+          "f1": 0.6154,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.7,
+        "strong": 0.4333,
+        "fair": 0.6333,
+        "limited": 0.5333
+      },
+      "prediction_distribution": {
+        "limited": 22,
+        "strong": 24,
+        "fair": 38,
+        "exceptional": 36
+      },
+      "confusion_matrix": [
+        [
+          21,
+          2,
+          5,
+          2
+        ],
+        [
+          10,
+          13,
+          6,
+          1
+        ],
+        [
+          4,
+          4,
+          19,
+          3
+        ],
+        [
+          1,
+          5,
+          8,
+          16
+        ]
+      ]
+    },
+    "SFT (Qwen3-30B-ob)": {
+      "display_name": "SFT (Qwen3-30B-ob)",
+      "n_valid": 120,
+      "accuracy": 0.5833,
+      "macro_f1": 0.5836,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.5366,
+          "recall": 0.7333,
+          "f1": 0.6197,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.5556,
+          "recall": 0.5,
+          "f1": 0.5263,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.5312,
+          "recall": 0.5667,
+          "f1": 0.5484,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.8,
+          "recall": 0.5333,
+          "f1": 0.64,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.7333,
+        "strong": 0.5,
+        "fair": 0.5667,
+        "limited": 0.5333
+      },
+      "prediction_distribution": {
+        "limited": 20,
+        "strong": 27,
+        "fair": 32,
+        "exceptional": 41
+      },
+      "confusion_matrix": [
+        [
+          22,
+          5,
+          1,
+          2
+        ],
+        [
+          13,
+          15,
+          2,
+          0
+        ],
+        [
+          6,
+          5,
+          17,
+          2
+        ],
+        [
+          0,
+          2,
+          12,
+          16
+        ]
+      ]
+    },
+    "SFT (Qwen3-4B-ob)": {
+      "display_name": "SFT (Qwen3-4B-ob)",
+      "n_valid": 120,
+      "accuracy": 0.5917,
+      "macro_f1": 0.5908,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.6154,
+          "recall": 0.8,
+          "f1": 0.6957,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.5667,
+          "recall": 0.5667,
+          "f1": 0.5667,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.4571,
+          "recall": 0.5333,
+          "f1": 0.4923,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.875,
+          "recall": 0.4667,
+          "f1": 0.6087,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.8,
+        "strong": 0.5667,
+        "fair": 0.5333,
+        "limited": 0.4667
+      },
+      "prediction_distribution": {
+        "strong": 30,
+        "limited": 16,
+        "fair": 35,
+        "exceptional": 39
+      },
+      "confusion_matrix": [
+        [
+          24,
+          3,
+          3,
+          0
+        ],
+        [
+          9,
+          17,
+          4,
+          0
+        ],
+        [
+          6,
+          6,
+          16,
+          2
+        ],
+        [
+          0,
+          4,
+          12,
+          14
+        ]
+      ]
+    },
+    "2-Model Ensemble": {
+      "display_name": "2-Model Ensemble",
+      "n_valid": 120,
+      "accuracy": 0.6083,
+      "macro_f1": 0.6069,
+      "per_class_metrics": {
+        "exceptional": {
+          "precision": 0.6053,
+          "recall": 0.7667,
+          "f1": 0.6765,
+          "support": 30.0
+        },
+        "strong": {
+          "precision": 0.64,
+          "recall": 0.5333,
+          "f1": 0.5818,
+          "support": 30.0
+        },
+        "fair": {
+          "precision": 0.5143,
+          "recall": 0.6,
+          "f1": 0.5538,
+          "support": 30.0
+        },
+        "limited": {
+          "precision": 0.7273,
+          "recall": 0.5333,
+          "f1": 0.6154,
+          "support": 30.0
+        }
+      },
+      "per_tier_accuracy": {
+        "exceptional": 0.7667,
+        "strong": 0.5333,
+        "fair": 0.6,
+        "limited": 0.5333
+      },
+      "prediction_distribution": {
+        "limited": 22,
+        "strong": 25,
+        "fair": 35,
+        "exceptional": 38
+      },
+      "confusion_matrix": [
+        [
+          23,
+          3,
+          1,
+          3
+        ],
+        [
+          10,
+          16,
+          4,
+          0
+        ],
+        [
+          5,
+          4,
+          18,
+          3
+        ],
+        [
+          0,
+          2,
+          12,
+          16
+        ]
+      ]
+    }
+  },
+  "ensemble_info": {
+    "2-Model Ensemble": {
+      "component_models": [
+        "gpt-4.1-nano-ob",
+        "qwen3-30b-ob"
+      ],
+      "method": "prob_avg"
+    }
+  },
+  "mcnemar_comparisons": {
+    "Baseline vs Best SFT Single": {
+      "model_1": "GPT-5.2 (Baseline)",
+      "model_2": "SFT (Qwen3-4B-ob)",
+      "statistic": 18.014705882352942,
+      "p_value": 2.1920504286510045e-05,
+      "b": 16.0,
+      "c": 52.0,
+      "significant": true
+    },
+    "Baseline vs 2-Model Ensemble": {
+      "model_1": "GPT-5.2 (Baseline)",
+      "model_2": "2-Model Ensemble",
+      "statistic": 19.557142857142857,
+      "p_value": 9.76350028747408e-06,
+      "b": 16.0,
+      "c": 54.0,
+      "significant": true
+    },
+    "Best SFT Single vs 2-Model Ensemble": {
+      "model_1": "SFT (Qwen3-4B-ob)",
+      "model_2": "2-Model Ensemble",
+      "statistic": 0.03571428571428571,
+      "p_value": 0.8501067391385259,
+      "b": 13.0,
+      "c": 15.0,
+      "significant": false
+    }
+  },
+  "bootstrap_accuracy_differences": {
+    "baseline_vs_best_sft": {
+      "comparison": "GPT-5.2 vs SFT (Qwen3-4B-ob)",
+      "accuracy_diff": 0.3,
+      "ci_lower": 0.175,
+      "ci_upper": 0.4166666666666667,
+      "std": 0.06293002190497109
+    },
+    "baseline_vs_2_ensemble": {
+      "comparison": "GPT-5.2 vs 2-Model Ensemble",
+      "accuracy_diff": 0.31666666666666665,
+      "ci_lower": 0.19166666666666668,
+      "ci_upper": 0.44166666666666665,
+      "std": 0.0635600518033202
+    }
+  },
+  "mediocrity_bias_analysis": {
+    "baseline": {
+      "model": "GPT-5.2",
+      "middle_tier_pct": 1.0,
+      "distribution": {
+        "fair": 36,
+        "strong": 84
+      }
+    },
+    "best_sft": {
+      "model": "SFT (Qwen3-4B-ob)",
+      "middle_tier_pct": 0.5417,
+      "distribution": {
+        "strong": 30,
+        "limited": 16,
+        "fair": 35,
+        "exceptional": 39
+      }
+    },
+    "2_model_ensemble": {
+      "model": "2-Model Ensemble",
+      "middle_tier_pct": 0.5,
+      "distribution": {
+        "limited": 22,
+        "strong": 25,
+        "fair": 35,
+        "exceptional": 38
+      }
+    }
+  },
+  "key_finding": "SFT training resolves the mediocrity bias observed in the base GPT-5.2 model. The untrained baseline clusters predictions predominantly in middle tiers (strong and fair), while SFT-trained models produce more balanced predictions across all four quality tiers, leading to improved per-tier accuracy especially for exceptional and limited categories."
+}

@@ -1,0 +1,516 @@
+{
+  "protocol": {
+    "frontier_primary_metric": "avg8_article_mean_for_stochastic__discrete_for_deterministic",
+    "frontier_discrete_policy_for_tests": "majority_vote_excluding_ties"
+  },
+  "grand_comparison": [
+    {
+      "evaluator": "Best Flagship (Gemini 3.1 Pro)",
+      "n": 120,
+      "accuracy": 0.3875992063492063,
+      "ci_lower": 0.3123499503968254,
+      "ci_upper": 0.4652802579365079,
+      "macro_f1": 0.3742720556279878,
+      "macro_f1_ci_lower": 0.2854286633386423,
+      "macro_f1_ci_upper": 0.4608958470103847,
+      "per_tier_accuracy": {
+        "exceptional": 0.3793103448275862,
+        "strong": 0.4482758620689655,
+        "fair": 0.6071428571428571,
+        "limited": 0.13793103448275862
+      }
+    },
+    {
+      "evaluator": "Flagship Average",
+      "n": 120,
+      "accuracy": 0.3105474386724386,
+      "ci_lower": 0.26265309343434345,
+      "ci_upper": 0.35963474025974024,
+      "macro_f1": 0.23432377942247481,
+      "macro_f1_ci_lower": 0.2122161248703732,
+      "macro_f1_ci_upper": 0.2516735862071724
+    },
+    {
+      "evaluator": "GPT-5.2 (pre-SFT)",
+      "n": 120,
+      "accuracy": 0.325,
+      "ci_lower": 0.24166666666666667,
+      "ci_upper": 0.4083333333333333,
+      "macro_f1": 0.21687862699098653,
+      "macro_f1_ci_lower": 0.17523219814241486,
+      "macro_f1_ci_upper": 0.255893170838823,
+      "per_tier_accuracy": {
+        "exceptional": 0.0,
+        "strong": 0.7,
+        "fair": 0.6,
+        "limited": 0.0
+      }
+    },
+    {
+      "evaluator": "Best SFT Single (SFT Qwen3-4B-ob)",
+      "n": 120,
+      "accuracy": 0.5916666666666667,
+      "ci_lower": 0.5,
+      "ci_upper": 0.675,
+      "macro_f1": 0.5908305462653288,
+      "macro_f1_ci_lower": 0.5016693878261043,
+      "macro_f1_ci_upper": 0.6745600638740735,
+      "per_tier_accuracy": {
+        "exceptional": 0.8,
+        "strong": 0.5666666666666667,
+        "fair": 0.5333333333333333,
+        "limited": 0.4666666666666667
+      }
+    },
+    {
+      "evaluator": "SFT 2-Model Ensemble",
+      "n": 120,
+      "accuracy": 0.6083333333333333,
+      "ci_lower": 0.5166666666666667,
+      "ci_upper": 0.6916666666666667,
+      "macro_f1": 0.6068798848210613,
+      "macro_f1_ci_lower": 0.5148822943249216,
+      "macro_f1_ci_upper": 0.6908361254562457,
+      "per_tier_accuracy": {
+        "exceptional": 0.7666666666666667,
+        "strong": 0.5333333333333333,
+        "fair": 0.6,
+        "limited": 0.5333333333333333
+      }
+    },
+    {
+      "evaluator": "Expert Indiv. Average",
+      "n": 48,
+      "accuracy": 0.3619791666666667,
+      "ci_lower": 0.3072916666666667,
+      "ci_upper": 0.421875,
+      "macro_f1": 0.3531131489912852,
+      "macro_f1_ci_lower": 0.3047233762928542,
+      "macro_f1_ci_upper": 0.3995737532847264
+    },
+    {
+      "evaluator": "Expert Majority (excl. ties)",
+      "n": 89,
+      "accuracy": 0.4157303370786517,
+      "ci_lower": 0.3146067415730337,
+      "ci_upper": 0.5168539325842697,
+      "macro_f1": 0.40392579810181195,
+      "macro_f1_ci_lower": 0.29626156494352884,
+      "macro_f1_ci_upper": 0.5048660604966528,
+      "per_tier_accuracy": {
+        "exceptional": 0.22727272727272727,
+        "strong": 0.5909090909090909,
+        "fair": 0.52,
+        "limited": 0.3
+      }
+    },
+    {
+      "evaluator": "Student Indiv. Average",
+      "n": 174,
+      "accuracy": 0.3173676419366075,
+      "ci_lower": 0.2967498258446535,
+      "ci_upper": 0.33830372692441657,
+      "macro_f1": 0.31756006246735907,
+      "macro_f1_ci_lower": 0.2938074277235008,
+      "macro_f1_ci_upper": 0.3413419324485191
+    },
+    {
+      "evaluator": "Student Matched N (excl. ties)",
+      "n": 89,
+      "accuracy": 0.33707865168539325,
+      "ci_lower": 0.2682926829268293,
+      "ci_upper": 0.4567901234567901,
+      "macro_f1": 0.33545338084844567,
+      "macro_f1_ci_lower": 0.23475573770120073,
+      "macro_f1_ci_upper": 0.4324294919534388,
+      "per_tier_accuracy": {
+        "exceptional": 0.2727272727272727,
+        "strong": 0.2916666666666667,
+        "fair": 0.55,
+        "limited": 0.2608695652173913
+      }
+    },
+    {
+      "evaluator": "Student Majority (full, excl. ties)",
+      "n": 103,
+      "accuracy": 0.4077669902912621,
+      "ci_lower": 0.3106796116504854,
+      "ci_upper": 0.5048543689320388,
+      "macro_f1": 0.40524593559076316,
+      "macro_f1_ci_lower": 0.3056733444631097,
+      "macro_f1_ci_upper": 0.49818846196701205,
+      "per_tier_accuracy": {
+        "exceptional": 0.3333333333333333,
+        "strong": 0.38461538461538464,
+        "fair": 0.6538461538461539,
+        "limited": 0.25925925925925924
+      }
+    }
+  ],
+  "best_flagship": {
+    "model_key": "google/gemini-3.1-pro-preview",
+    "display_name": "Gemini 3.1 Pro",
+    "accuracy_primary": 0.3875992063492063,
+    "accuracy_majority": 0.391304347826087,
+    "ci_lower_primary": 0.3123499503968254,
+    "ci_upper_primary": 0.4652802579365079,
+    "n_primary": 120,
+    "n_discrete_majority": 115
+  },
+  "flagship_average": {
+    "accuracy": 0.3105474386724386,
+    "macro_f1": 0.23432377942247481,
+    "macro_f1_ci_lower": 0.2122161248703732,
+    "macro_f1_ci_upper": 0.2516735862071724,
+    "per_model_accuracies": {
+      "z-ai/glm-5": 0.335,
+      "moonshotai/kimi-k2.5": 0.3146,
+      "google/gemini-2.5-pro": 0.2948,
+      "google/gemini-3.1-pro-preview": 0.3876,
+      "anthropic/claude-opus-4.6": 0.2802,
+      "openai/gpt-5.2-high": 0.3104,
+      "x-ai/grok-4.1-fast": 0.3323,
+      "minimax/minimax-m2.5": 0.2833,
+      "deepseek/deepseek-v3.2-speciale": 0.2667,
+      "qwen/qwen3.5-plus-02-15": 0.3289,
+      "doubao-seed-2-0-pro-260215": 0.2823
+    },
+    "per_model_macro_f1": {
+      "z-ai/glm-5": 0.302877,
+      "moonshotai/kimi-k2.5": 0.239094,
+      "google/gemini-2.5-pro": 0.24985,
+      "google/gemini-3.1-pro-preview": 0.374272,
+      "anthropic/claude-opus-4.6": 0.144549,
+      "openai/gpt-5.2-high": 0.207045,
+      "x-ai/grok-4.1-fast": 0.280649,
+      "minimax/minimax-m2.5": 0.17014,
+      "deepseek/deepseek-v3.2-speciale": 0.148374,
+      "qwen/qwen3.5-plus-02-15": 0.249804,
+      "doubao-seed-2-0-pro-260215": 0.210908
+    },
+    "ci_lower": 0.26265309343434345,
+    "ci_upper": 0.35963474025974024
+  },
+  "individual_averages": {
+    "expert": {
+      "n_raters": 48,
+      "mean_accuracy": 0.3619791666666667,
+      "std": 0.20505510308553268,
+      "ci_lower": 0.3072916666666667,
+      "ci_upper": 0.421875,
+      "pooled_macro_f1": 0.3531131489912852,
+      "pooled_macro_f1_ci_lower": 0.3047233762928542,
+      "pooled_macro_f1_ci_upper": 0.3995737532847264,
+      "n_pooled_ratings": 384
+    },
+    "student": {
+      "n_raters": 174,
+      "mean_accuracy": 0.3173676419366075,
+      "std": 0.14195897733999704,
+      "ci_lower": 0.2967498258446535,
+      "ci_upper": 0.33830372692441657,
+      "pooled_macro_f1": 0.31756006246735907,
+      "pooled_macro_f1_ci_lower": 0.2938074277235008,
+      "pooled_macro_f1_ci_upper": 0.3413419324485191,
+      "n_pooled_ratings": 2530
+    }
+  },
+  "expert_majority_vote_details": {
+    "n_total": 120,
+    "n_ties": 31,
+    "n_clear_majority": 89,
+    "accuracy_excl_ties": 0.4157303370786517
+  },
+  "student_majority_vote_details": {
+    "n_total": 120,
+    "n_ties": 17,
+    "n_clear_majority": 103,
+    "accuracy_excl_ties": 0.4077669902912621
+  },
+  "kappa_matrix": {
+    "labels": [
+      "Best Flagship (Gemini 3.1 Pro)",
+      "GPT-5.2 (pre-SFT)",
+      "Best SFT Single (SFT Qwen3-4B-ob)",
+      "SFT 2-Model Ensemble",
+      "Expert Majority (excl. ties)",
+      "Student Majority (full, excl. ties)",
+      "Student Matched N (excl. ties)"
+    ],
+    "values": [
+      [
+        1.0,
+        0.36010644732067254,
+        0.2623554153522608,
+        0.2609101275007774,
+        0.2568735271013354,
+        0.1949984657870512,
+        0.1795511221945137
+      ],
+      [
+        0.36010644732067254,
+        1.0,
+        0.06241067174845165,
+        0.09916589434661725,
+        0.12195633921074724,
+        0.1508788303002022,
+        0.12401574803149606
+      ],
+      [
+        0.2623554153522608,
+        0.06241067174845165,
+        1.0,
+        0.5921065055235577,
+        0.14657534246575343,
+        0.1805466444244835,
+        0.17174280879864637
+      ],
+      [
+        0.2609101275007774,
+        0.09916589434661725,
+        0.5921065055235577,
+        1.0,
+        0.22453083109919572,
+        0.1580022991442074,
+        0.05843828715365237
+      ],
+      [
+        0.2568735271013354,
+        0.12195633921074724,
+        0.14657534246575343,
+        0.22453083109919572,
+        1.0,
+        0.2484984984984985,
+        0.08949287371561154
+      ],
+      [
+        0.1949984657870512,
+        0.1508788303002022,
+        0.1805466444244835,
+        0.1580022991442074,
+        0.2484984984984985,
+        1.0,
+        0.41538461538461535
+      ],
+      [
+        0.1795511221945137,
+        0.12401574803149606,
+        0.17174280879864637,
+        0.05843828715365237,
+        0.08949287371561154,
+        0.41538461538461535,
+        1.0
+      ]
+    ]
+  },
+  "kappa_pairwise": {
+    "Best Flagship (Gemini 3.1 Pro) vs GPT-5.2 (pre-SFT)": 0.36010644732067254,
+    "Best Flagship (Gemini 3.1 Pro) vs Best SFT Single (SFT Qwen3-4B-ob)": 0.2623554153522608,
+    "Best Flagship (Gemini 3.1 Pro) vs SFT 2-Model Ensemble": 0.2609101275007774,
+    "Best Flagship (Gemini 3.1 Pro) vs Expert Majority (excl. ties)": 0.2568735271013354,
+    "Best Flagship (Gemini 3.1 Pro) vs Student Majority (full, excl. ties)": 0.1949984657870512,
+    "Best Flagship (Gemini 3.1 Pro) vs Student Matched N (excl. ties)": 0.1795511221945137,
+    "GPT-5.2 (pre-SFT) vs Best SFT Single (SFT Qwen3-4B-ob)": 0.06241067174845165,
+    "GPT-5.2 (pre-SFT) vs SFT 2-Model Ensemble": 0.09916589434661725,
+    "GPT-5.2 (pre-SFT) vs Expert Majority (excl. ties)": 0.12195633921074724,
+    "GPT-5.2 (pre-SFT) vs Student Majority (full, excl. ties)": 0.1508788303002022,
+    "GPT-5.2 (pre-SFT) vs Student Matched N (excl. ties)": 0.12401574803149606,
+    "Best SFT Single (SFT Qwen3-4B-ob) vs SFT 2-Model Ensemble": 0.5921065055235577,
+    "Best SFT Single (SFT Qwen3-4B-ob) vs Expert Majority (excl. ties)": 0.14657534246575343,
+    "Best SFT Single (SFT Qwen3-4B-ob) vs Student Majority (full, excl. ties)": 0.1805466444244835,
+    "Best SFT Single (SFT Qwen3-4B-ob) vs Student Matched N (excl. ties)": 0.17174280879864637,
+    "SFT 2-Model Ensemble vs Expert Majority (excl. ties)": 0.22453083109919572,
+    "SFT 2-Model Ensemble vs Student Majority (full, excl. ties)": 0.1580022991442074,
+    "SFT 2-Model Ensemble vs Student Matched N (excl. ties)": 0.05843828715365237,
+    "Expert Majority (excl. ties) vs Student Majority (full, excl. ties)": 0.2484984984984985,
+    "Expert Majority (excl. ties) vs Student Matched N (excl. ties)": 0.08949287371561154,
+    "Student Majority (full, excl. ties) vs Student Matched N (excl. ties)": 0.41538461538461535
+  },
+  "complementarity": {
+    "both_correct": 24,
+    "ai_only_correct": 32,
+    "human_only_correct": 13,
+    "neither_correct": 20,
+    "total": 89,
+    "both_correct_pct": 26.96629213483146,
+    "ai_only_pct": 35.95505617977528,
+    "human_only_pct": 14.606741573033707,
+    "neither_pct": 22.47191011235955,
+    "shared_error_pct": 30.76923076923077,
+    "complementary_error_pct": 69.23076923076923,
+    "combined_accuracy": 0.5842696629213483
+  },
+  "mcnemar_tests": {
+    "SFT 2-Ensemble vs Expert": {
+      "statistic": 7.2,
+      "p_value": 0.007290358091535665,
+      "p_corrected": 0.06561322282382098,
+      "significant": false,
+      "b": 32.0,
+      "c": 13.0
+    },
+    "SFT 2-Ensemble vs Student (Full)": {
+      "statistic": 9.58695652173913,
+      "p_value": 0.0019596450541655708,
+      "p_corrected": 0.017636805487490137,
+      "significant": true,
+      "b": 34.0,
+      "c": 12.0
+    },
+    "Expert vs Student (Full)": {
+      "statistic": 0.03333333333333333,
+      "p_value": 0.8551321405847059,
+      "p_corrected": 1.0,
+      "significant": false,
+      "b": 15.0,
+      "c": 15.0
+    },
+    "SFT 2-Ensemble vs GPT-5.2": {
+      "statistic": 15.557142857142857,
+      "p_value": 8.004864125543687e-05,
+      "p_corrected": 0.0007204377712989318,
+      "significant": true,
+      "b": 52.0,
+      "c": 18.0
+    },
+    "SFT Single vs GPT-5.2": {
+      "statistic": 13.728571428571428,
+      "p_value": 0.0002112167580355928,
+      "p_corrected": 0.0019009508223203353,
+      "significant": true,
+      "b": 51.0,
+      "c": 19.0
+    },
+    "SFT 2-Ensemble vs SFT Single": {
+      "statistic": 0.03571428571428571,
+      "p_value": 0.8501067391385259,
+      "p_corrected": 1.0,
+      "significant": false,
+      "b": 15.0,
+      "c": 13.0
+    },
+    "SFT 2-Ensemble vs Flagship": {
+      "statistic": 10.173076923076923,
+      "p_value": 0.001425062561992374,
+      "p_corrected": 0.012825563057931366,
+      "significant": true,
+      "b": 38.0,
+      "c": 14.0
+    },
+    "Flagship vs Expert": {
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "p_corrected": 1.0,
+      "significant": false,
+      "b": 17.0,
+      "c": 16.0
+    },
+    "Flagship vs GPT-5.2": {
+      "statistic": 0.9230769230769231,
+      "p_value": 0.3366683676100388,
+      "p_corrected": 1.0,
+      "significant": false,
+      "b": 23.0,
+      "c": 16.0
+    }
+  },
+  "bonferroni_correction": {
+    "alpha_corrected": 0.005555555555555556,
+    "n_tests": 9
+  },
+  "bootstrap_accuracy_differences": {
+    "SFT 2-Ensemble vs Expert": {
+      "estimate": 0.21348314606741572,
+      "ci_lower": 0.06741573033707865,
+      "ci_upper": 0.3595505617977528,
+      "std": 0.0724929987447335
+    },
+    "SFT 2-Ensemble vs Student (Full)": {
+      "estimate": 0.21359223300970873,
+      "ci_lower": 0.08737864077669903,
+      "ci_upper": 0.3300970873786408,
+      "std": 0.062428723571802604
+    },
+    "Expert vs Student (Full)": {
+      "estimate": 0.0,
+      "ci_lower": -0.14285714285714285,
+      "ci_upper": 0.12987012987012986,
+      "std": 0.07094243823001724
+    },
+    "SFT 2-Ensemble vs GPT-5.2": {
+      "estimate": 0.2833333333333333,
+      "ci_lower": 0.15,
+      "ci_upper": 0.4083333333333333,
+      "std": 0.06515285632027878
+    },
+    "SFT Single vs GPT-5.2": {
+      "estimate": 0.26666666666666666,
+      "ci_lower": 0.14166666666666666,
+      "ci_upper": 0.39166666666666666,
+      "std": 0.0653666750781821
+    },
+    "SFT 2-Ensemble vs SFT Single": {
+      "estimate": 0.016666666666666666,
+      "ci_lower": -0.075,
+      "ci_upper": 0.1,
+      "std": 0.04377880045693413
+    }
+  },
+  "student_matched_n_monte_carlo": {
+    "mean_accuracy": 0.36096308008251715,
+    "std": 0.048021841562669414,
+    "ci_lower": 0.2682926829268293,
+    "ci_upper": 0.4567901234567901,
+    "n_trials": 5000,
+    "mean_effective_n": 83.3746
+  },
+  "chat_model_gpt-5.2": {
+    "accuracy": 0.325,
+    "macro_f1": 0.21687862699098653,
+    "n": 120,
+    "ci_lower": 0.24166666666666667,
+    "ci_upper": 0.4083333333333333,
+    "macro_f1_ci_lower": 0.17523219814241486,
+    "macro_f1_ci_upper": 0.255893170838823
+  },
+  "chat_model_kimi-k2-0905-preview": {
+    "accuracy": 0.35833333333333334,
+    "macro_f1": 0.3252827928467528,
+    "n": 120,
+    "ci_lower": 0.275,
+    "ci_upper": 0.45,
+    "macro_f1_ci_lower": 0.2444575588193878,
+    "macro_f1_ci_upper": 0.40590172237520483
+  },
+  "chat_model_deepseek-chat": {
+    "accuracy": 0.275,
+    "macro_f1": 0.14945838475250242,
+    "n": 120,
+    "ci_lower": 0.2,
+    "ci_upper": 0.35833333333333334,
+    "macro_f1_ci_lower": 0.10273972602739727,
+    "macro_f1_ci_upper": 0.20310537124420253
+  },
+  "sensitivity_filtered_experts": {
+    "n_raters_unfiltered": 48,
+    "n_raters_filtered": 39,
+    "majority_vote_unfiltered": {
+      "accuracy": 0.4157303370786517,
+      "n_clear_majority": 89,
+      "n_ties": 31
+    },
+    "majority_vote_filtered": {
+      "accuracy": 0.39705882352941174,
+      "n_clear_majority": 68,
+      "n_ties": 52
+    },
+    "individual_avg_unfiltered": {
+      "mean_accuracy": 0.3619791666666667,
+      "n_raters": 48
+    },
+    "individual_avg_filtered": {
+      "mean_accuracy": 0.36217948717948717,
+      "n_raters": 39
+    }
+  }
+}
